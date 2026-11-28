@@ -1,0 +1,1762 @@
+[
+{
+"t": "Absolute dispersion",
+"d": "The amount of variability or spread in a set of data, without comparing it to any specific reference point or benchmark.",
+"l": "A"
+},
+{
+"t": "Absolute risk aversion",
+"d": "A measure of the decline in an investor’s utility with each incremental increase in risk, holding wealth constant.",
+"l": "A"
+},
+{
+"t": "Actual returns",
+"d": "Returns on an investment after the investment period has ended that may differ from expected returns. Also known as ex post returns or realized returns.",
+"l": "A"
+},
+{
+"t": "After-tax nominal return",
+"d": "The total return minus any allowances for capital gains taxes on realized gains and for income taxes on investment distributions.",
+"l": "A"
+},
+{
+"t": "Alternative data",
+"d": "Information collected from non-traditional sources, such as social media, satellite imagery, and web traffic, that extends beyond traditional data.",
+"l": "A"
+},
+{
+"t": "Alternative hypothesis",
+"d": "The complement to the null hypothesis, and the null and the alternative hypotheses are mutually exclusive and exhaustive for the values of the parameter being tested.",
+"l": "A"
+},
+{
+"t": "Analytic pricing formula",
+"d": "A formula for calculating the price of a financial asset, not always in closed form.",
+"l": "A"
+},
+{
+"t": "Annuity",
+"d": "A fixed-income stream of periodic cash flows paid or received over a finite period, without a final lump-sum or bullet repayment.",
+"l": "A"
+},
+{
+"t": "Annuity contracts",
+"d": "A financial product that pays out a fixed stream of payments during the life of the contract.",
+"l": "A"
+},
+{
+"t": "A posteriori probability",
+"d": "The probability of an event or hypothesis after incorporating or conditioned on new evidence derived using Bayes’ theorem. Also known as posterior probability.",
+"l": "A"
+},
+{
+"t": "A priori probability",
+"d": "The probability of an event or hypothesis before considering new data; reflects pre-existing beliefs based on prior knowledge. Also known as prior probability.",
+"l": "A"
+},
+{
+"t": "Arithmetic mean return",
+"d": "The simple average of all holding period returns. Also known as arithmetic average return.",
+"l": "A"
+},
+{
+"t": "Arithmetic–geometric mean inequality",
+"d": "For any set of non-negative real numbers, the geometric mean is always less than or equal to the arithmetic mean.",
+"l": "A"
+},
+{
+"t": "Artificial intelligence (AI)",
+"d": "Technologies enabling computers to perform tasks that typically require human intelligence, such as pattern recognition and decision-making.",
+"l": "A"
+},
+{
+"t": "Asian-style options",
+"d": "Options with payoffs based on the average price of the underlying asset during the option’s life.",
+"l": "A"
+},
+{
+"t": "Autocorrelation",
+"d": "A condition in regression analysis where the residuals are correlated across observations, violating the assumption of independence.",
+"l": "A"
+},
+{
+"t": "Average",
+"d": "Quantifies the central tendency and is the sum of all values in a dataset divided by the number of values. Also called mean.",
+"l": "A"
+},
+{
+"t": "Backpropagation",
+"d": "An algorithm used to train neural networks by adjusting weights in response to errors between predicted and actual outputs, improving model accuracy.",
+"l": "B"
+},
+{
+"t": "Basis point (bp)",
+"d": "A unit of measurement that equals 0.01% (1/100th of a percent), or 0.0001 in decimal form.",
+"l": "B"
+},
+{
+"t": "Bayes’ theorem",
+"d": "A process of updating the probabilities of hypotheses when given evidence by refining initial beliefs, or a priori probabilities, in light of additional data, or a posteriori probability. Also known as Bayes’ rule or Bayes’ formula.",
+"l": "B"
+},
+{
+"t": "Bernoulli distribution",
+"d": "Discrete distribution with one trial and two possible outcomes, where success occurs with probability p and failure occurs with probability 1 − p.",
+"l": "B"
+},
+{
+"t": "Bessel’s correction",
+"d": "An adjustment made to the calculation of sample variance to make these statistics unbiased estimators of the population variance and standard deviation by using (n – 1) instead of the same size, n, in the denominator.",
+"l": "B"
+},
+{
+"t": "Best linear unbiased estimator (BLUE)",
+"d": "An estimator that is both unbiased and efficient among all estimators that are linear combinations of the data.",
+"l": "B"
+},
+{
+"t": "Beta",
+"d": "A measure of the sensitivity of price changes in a particular asset relative to changes in the market portfolio. This is a measure of systematic risk, risk that cannot be diversified away.",
+"l": "B"
+},
+{
+"t": "Big data",
+"d": "Immense volumes of structured and unstructured data characterized by high volume, velocity, variety, and veracity, generated from various sources.",
+"l": "B"
+},
+{
+"t": "Binomial distribution",
+"d": "Distribution where one models the outcomes in a fixed number of independent trials, where each trial has two possible outcomes: success or failure. It builds on the Bernoulli distribution.",
+"l": "B"
+},
+{
+"t": "Black–Scholes–Merton formula",
+"d": "A closed-form formula to value plain-vanilla European-style calls and puts.",
+"l": "B"
+},
+{
+"t": "Bootstrapping",
+"d": "Resamples historical data with replacement to create synthetic datasets, preserving distribution while introducing randomness. Also called bootstrap simulation.",
+"l": "B"
+},
+{
+"t": "Bootstrap simulation",
+"d": "Resamples historical data with replacement to create synthetic datasets, preserving distribution while introducing randomness. Also called bootstrapping.",
+"l": "B"
+},
+{
+"t": "Business risk",
+"d": "The risk inherent to the nature of a firm’s operations.",
+"l": "B"
+},
+{
+"t": "Call option",
+"d": "Allows an investor to buy the underlying asset at a predetermined price in the future.",
+"l": "C"
+},
+{
+"t": "Capital allocation line (CAL)",
+"d": "A depiction of all combinations of risk and return achieved by blending a risk-free asset with a specific risky portfolio.",
+"l": "C"
+},
+{
+"t": "Capital appreciation return",
+"d": "The change in price between the time of an initial investment and the price at some later valuation date. Also known as price return.",
+"l": "C"
+},
+{
+"t": "Capital asset pricing model (CAPM)",
+"d": "A simple market equilibrium framework that relates an asset’s expected return to its systematic (market) risk, measured by beta.",
+"l": "C"
+},
+{
+"t": "Capital distribution return",
+"d": "Return on distributions received through cash dividends, interest payments, or other types of capital distributions.",
+"l": "C"
+},
+{
+"t": "Capital market line (CML)",
+"d": "A special case of the CAL representing optimal portfolios that mix a risk-free asset with the market portfolio.",
+"l": "C"
+},
+{
+"t": "Cash flow additivity principle",
+"d": "The principle that cash flows occurring at the same point in time can simply be added and the present value will not change.",
+"l": "C"
+},
+{
+"t": "Central limit theorem (CLT)",
+"d": "Random samples from any distribution with a finite mean and finite variance will converge to a normal distribution as the sample sizes increase.",
+"l": "C"
+},
+{
+"t": "Cholesky decomposition",
+"d": "A technique for matrix factorization; used to generate correlated random variables.",
+"l": "C"
+},
+{
+"t": "Closed-form solution",
+"d": "An exact solution derived through standard mathematical operations without approximations.",
+"l": "C"
+},
+{
+"t": "Cluster sampling",
+"d": "A sampling method that divides the population into mini-representative clusters, from which entire clusters are randomly selected.",
+"l": "C"
+},
+{
+"t": "Coefficient of determination",
+"d": "R squared, . A statistical measure representing the proportion of variance in the dependent variable that is explained by the independent variable(s).",
+"l": "C"
+},
+{
+"t": "Coefficient of variation (CV)",
+"d": "A standardized measure of dispersion, the ratio of the standard deviation to the mean. It is useful for comparing the relative variability of datasets with different units or means.",
+"l": "C"
+},
+{
+"t": "Conditional covariance",
+"d": "Measure of the co-movement of two variables, given the condition on a third variable.",
+"l": "C"
+},
+{
+"t": "Conditional mean",
+"d": "The expected value of a random variable given that a certain condition is true.",
+"l": "C"
+},
+{
+"t": "Conditional variance",
+"d": "The dispersion of a random variable around its conditional mean.",
+"l": "C"
+},
+{
+"t": "Confidence intervals",
+"d": "A probabilistic range of values constructed from sample data to provide a specified probability of containing the true parameter value.",
+"l": "C"
+},
+{
+"t": "Confidence level",
+"d": "The complement of the levels of significance, α%, representing the probability that the interval contains the true parameter value, (1 – α)%.",
+"l": "C"
+},
+{
+"t": "Consistent estimator",
+"d": "An estimator that converges to the true parameter value as the sample size increases.",
+"l": "C"
+},
+{
+"t": "Constituent securities",
+"d": "Securities that make up an index.",
+"l": "C"
+},
+{
+"t": "Contingency table",
+"d": "Tabular representation that summarizes the relationship between several categorical variables.",
+"l": "C"
+},
+{
+"t": "Contingent claim security",
+"d": "A security whose value depends on the price of an underlying asset.",
+"l": "C"
+},
+{
+"t": "Continuous random variable",
+"d": "A random variable with an infinite number of possible values within a given range.",
+"l": "C"
+},
+{
+"t": "Continuous uniform distribution",
+"d": "A probability distribution where all outcomes within a specified range are equally likely. Often, the range is between 0 and 1.",
+"l": "C"
+},
+{
+"t": "Continuously compounded return",
+"d": "The natural logarithm of the ratio of the ending total value and starting total value for a given period. Also known as logarithmic return.",
+"l": "C"
+},
+{
+"t": "Convenience sampling",
+"d": "A sampling method involving selecting accessible elements quickly and at low cost. It may be useful for preliminary studies, but it may also provide biased estimates of population parameters.",
+"l": "C"
+},
+{
+"t": "Copulas",
+"d": "Mathematical functions that couple multivariate distribution functions, capturing dependencies between random variables.",
+"l": "C"
+},
+{
+"t": "Corpora",
+"d": "A large and structured collection of texts or datasets used to develop, train, and refine algorithms, especially in natural language processing and machine learning.",
+"l": "C"
+},
+{
+"t": "Correlation",
+"d": "Quantifies the degree to which two variables move in a linear relationship with each other.",
+"l": "C"
+},
+{
+"t": "Correlation matrix",
+"d": "A table that shows the strength and direction of linear relationships between asset returns, with values ranging from −1 to 1 and diagonal elements equal to 1.",
+"l": "C"
+},
+{
+"t": "Coupon bonds",
+"d": "Bonds with intermediate, periodic, cash interest payments, and a final repayment of the principal amount borrowed.",
+"l": "C"
+},
+{
+"t": "Covariance",
+"d": "Quantifies the joint variability of two random variables. If the variables tend to show similar co- movements, the covariance is positive; if they show opposite behavior, it is negative.",
+"l": "C"
+},
+{
+"t": "Covariance matrix",
+"d": "A table that shows how asset returns move together, with variances on the diagonal and covariances on the off-diagonal.",
+"l": "C"
+},
+{
+"t": "Credit risk",
+"d": "The risk that relates to the possibility that an obligor may not be able to meet its debt obligations.",
+"l": "C"
+},
+{
+"t": "Critical values",
+"d": "Values determined by the chosen levels of significance and the test’s probability distribution that depends on the nature of the data and the specific test.",
+"l": "C"
+},
+{
+"t": "Cross-sectional data",
+"d": "This type of data reflects multiple entities at the same point in time, such as different companies in the same year.",
+"l": "C"
+},
+{
+"t": "Cumulative distribution function (CDF)",
+"d": "Gives the probability that the random variable X takes on a value less than or equal to x.",
+"l": "C"
+},
+{
+"t": "Current yield",
+"d": "The annual coupon payments divided by the market price of the bond.",
+"l": "C"
+},
+{
+"t": "Data lakes",
+"d": "Centralized repositories that store large volumes of structured, semi-structured, and unstructured data in their original format for flexible processing and analysis.",
+"l": "D"
+},
+{
+"t": "Data leakage",
+"d": "A situation when information from outside the intended training dataset inadvertently influences the model’s learning process, leading to overly optimistic performance during training but poor generalization.",
+"l": "D"
+},
+{
+"t": "Data mining",
+"d": "A subset of data science that specifically focuses on identifying and extracting patterns, information, and knowledge from very large datasets using series of specialized algorithms to uncover hidden patterns.",
+"l": "D"
+},
+{
+"t": "Data science",
+"d": "An interdisciplinary field combining statistical methods, mathematical approaches, computational tools, and domain-specific knowledge.",
+"l": "D"
+},
+{
+"t": "Decile",
+"d": "A quantile division wherein the interval size is 10% of the data observations.",
+"l": "D"
+},
+{
+"t": "Decision tree",
+"d": "Probabilistic analysis of possible future states across distinct paths, each representing a specific outcome with an assigned probability. Also known as probability tree.",
+"l": "D"
+},
+{
+"t": "Deep learning",
+"d": "A subset of machine learning where neural networks with multiple hidden layers perform multistage, non-linear data processing to identify complex patterns.",
+"l": "D"
+},
+{
+"t": "Degrees of freedom",
+"d": "The amount of independent information available to estimate parameters of a distribution, with higher degrees indicating more flexibility in the data to estimate these parameters accurately.",
+"l": "D"
+},
+{
+"t": "Dependent variable",
+"d": "The variable being explained or predicted in a model, often denoted as Y.",
+"l": "D"
+},
+{
+"t": "Diffuse prior",
+"d": "An event that has equal probabilities of occurring.",
+"l": "D"
+},
+{
+"t": "Discount",
+"d": "In the case of bonds, “discount” refers to the amount by which a bond is priced below its face (par) value.",
+"l": "D"
+},
+{
+"t": "Discount rate",
+"d": "An interest rate that reflects the risk premium associated with the debt and the borrower.",
+"l": "D"
+},
+{
+"t": "Discrete random variable",
+"d": "A random variable with a countable number of distinct values as outcomes.",
+"l": "D"
+},
+{
+"t": "Dispersion",
+"d": "The extent to which observations in a distribution are distributed around the average observation. Measures include variance, standard deviation, and range.",
+"l": "D"
+},
+{
+"t": "Distributed computing frameworks",
+"d": "Software systems that enable processing and analysis of large-scale datasets across multiple machines to manage complex computational tasks.",
+"l": "D"
+},
+{
+"t": "Distribution function",
+"d": "Provides a complete description of the probability distribution of X, defining how probabilities are assigned to different values or intervals of values that the random variable can take.",
+"l": "D"
+},
+{
+"t": "Diversification benefit",
+"d": "The reduction in overall portfolio risk achieved by combining assets that are not perfectly correlated.",
+"l": "D"
+},
+{
+"t": "Dividend payout ratio",
+"d": "The ratio of cash dividends paid to earnings for a period.",
+"l": "D"
+},
+{
+"t": "Dividend yield",
+"d": "The annual per-share dividends for a company divided by the share price.",
+"l": "D"
+},
+{
+"t": "Divisor",
+"d": "Normalizes the aggregate reference value of an index to a convenient initial value.",
+"l": "D"
+},
+{
+"t": "Dummy variable",
+"d": "See indicator variable.",
+"l": "D"
+},
+{
+"t": "Efficient frontier",
+"d": "A representation of optimal portfolios that offer the highest return for each risk level or minimize risk for a given return. Also known as Markowitz efficient frontier.",
+"l": "E"
+},
+{
+"t": "Efficient set",
+"d": "A set of portfolios that either maximize return for a given risk or minimize risk for a given return, forming part of the efficient frontier.",
+"l": "E"
+},
+{
+"t": "Embedded options",
+"d": "Rights embedded in financial contracts, such as a mortgage borrower's right to early repayment.",
+"l": "E"
+},
+{
+"t": "Epochs",
+"d": "Model training cycles in which the entire training dataset undergoes a complete pass through. Specifically used in data science.",
+"l": "E"
+},
+{
+"t": "Equal weighting",
+"d": "Weighs each constituent security in an index equally.",
+"l": "E"
+},
+{
+"t": "Error term",
+"d": "In the population regression model, the difference between the observed value and the expected value of the dependent variable given the independent variables, representing unobserved factors affecting the dependent variable.",
+"l": "E"
+},
+{
+"t": "Estimation",
+"d": "The sample mean is a point estimate around which a confidence interval can be constructed to likely include the population mean.",
+"l": "E"
+},
+{
+"t": "European-style call option",
+"d": "An option that is only exercisable on a given date.",
+"l": "E"
+},
+{
+"t": "Excess kurtosis",
+"d": "The degree of peakedness or flatness in a distribution compared to the normal distribution, which has a kurtosis of 3.",
+"l": "E"
+},
+{
+"t": "Excess returns",
+"d": "The difference between an asset’s return and the return on some reference rate, such as the risk- free rate or a market benchmark.",
+"l": "E"
+},
+{
+"t": "Expectation operator",
+"d": "The expected value of a random variable.",
+"l": "E"
+},
+{
+"t": "Expected returns",
+"d": "Expected returns on an investment over a specified period, and as such, they are not guaranteed but are estimated based on historical data, current market conditions, and analysis of the asset or investment. Also known as anticipated returns or ex ante returns.",
+"l": "E"
+},
+{
+"t": "Expected value",
+"d": "The average outcome of a random variable over an infinite number of trials. Also known as unconditional expectation or unconditional mean.",
+"l": "E"
+},
+{
+"t": "Fat-tailed distribution",
+"d": "A distribution that has heavier tails than a normal distribution, indicating a higher likelihood of extreme values. Also called long-tailed or leptokurtic distribution.",
+"l": "F"
+},
+{
+"t": "Feasible portfolios",
+"d": "Combinations of available assets created by adjusting their weights.",
+"l": "F"
+},
+{
+"t": "Financial assets",
+"d": "Cash, or a contractual claim on something of value, and includes equity, the ownership claim, debt, claim on specific future cash flows, and hybrids.",
+"l": "F"
+},
+{
+"t": "Financial data science",
+"d": "A specialized branch of data science applying its principles specifically to financial data to support investment, trading, and risk assessment decisions.",
+"l": "F"
+},
+{
+"t": "Financial indicators",
+"d": "Observable but not directly tradable indicators and metrics of value, such as exchange rates, interest rates, and market indexes.",
+"l": "F"
+},
+{
+"t": "Financial instruments",
+"d": "Financial assets and other instruments that derive their value from other financial or tangible assets and include derivatives.",
+"l": "F"
+},
+{
+"t": "Financial risk",
+"d": "The risk that there can be losses arising from investing and/or the use of financial leverage (or debt) due to fluctuations in prices.",
+"l": "F"
+},
+{
+"t": "Fintech",
+"d": "Technological innovations in the design and delivery of financial services and products.",
+"l": "F"
+},
+{
+"t": "Forward price-to-earnings ratio",
+"d": "A price-to-earnings ratio calculated on the basis of a forecast of earnings per share; a stock’s current price divided by next year’s expected earnings per share.",
+"l": "F"
+},
+{
+"t": "Fundamental weighting",
+"d": "Weight of each constituent security within an index based on one or more fundamental factors, such as dividends, earnings, or assets.",
+"l": "F"
+},
+{
+"t": "Gaussian distribution",
+"d": "A continuous probability distribution characterized by a symmetrical, bell-shaped curve, and defined completely by its mean and standard deviation. It is a cornerstone of statistical analysis. The “bell” shape means that observations near the mean are more likely than those away from it. Also known as normal distribution.",
+"l": "G"
+},
+{
+"t": "Generative adversarial networks (GANs)",
+"d": "Neural networks comprising a generator and a discriminator that work together to produce realistic synthetic data.",
+"l": "G"
+},
+{
+"t": "Generative AI",
+"d": "Artificial intelligence systems that create new content, data, or solutions based on patterns extracted from existing data.",
+"l": "G"
+},
+{
+"t": "Geometric average return",
+"d": "Represents the average rate at which an asset’s value grows over time, accounting for the compounding of returns. Also known as the geometric mean return.",
+"l": "G"
+},
+{
+"t": "Global minimum-variance portfolio",
+"d": "The portfolio of risky assets with the lowest possible standard deviation among all feasible portfolios.",
+"l": "G"
+},
+{
+"t": "Gradient descent",
+"d": "An optimization algorithm that iteratively adjusts parameters in the opposite direction of the gradient to minimize a loss function.",
+"l": "G"
+},
+{
+"t": "Gross return",
+"d": "The return earned by a manager after deducting trading expenses, commissions, and similar fees directly associated with generating investment returns.",
+"l": "G"
+},
+{
+"t": "Hedge ratio",
+"d": "The optimal proportion of a hedging instrument needed to mitigate the risk in an underlying position.",
+"l": "H"
+},
+{
+"t": "Heteroskedasticity",
+"d": "A condition where the variance of the error terms varies across observations, violating the assumption of homoskedasticity.",
+"l": "H"
+},
+{
+"t": "Hidden layers",
+"d": "Intermediate layers in a neural network where data transformations occur, refining features to reveal underlying patterns.",
+"l": "H"
+},
+{
+"t": "High-frequency data",
+"d": "Data that are collected or recorded at extremely short intervals, such as milliseconds or microseconds.",
+"l": "H"
+},
+{
+"t": "High-frequency trading (HFT)",
+"d": "A type of trading using powerful computers to take advantage of small price changes by algorithmically buying and selling financial assets at extremely fast speeds.",
+"l": "H"
+},
+{
+"t": "Historical simulation",
+"d": "Uses real-world historical data to model future outcomes, assessing risks based on past events.",
+"l": "H"
+},
+{
+"t": "Homoskedasticity",
+"d": "A condition where the variance of the error terms is constant across all observations, an assumption in ordinary least squares regression.",
+"l": "H"
+},
+{
+"t": "Hypothesis testing",
+"d": "The process of assessing the probability that a sample statistic reflects a specific population parameter and objectively evaluating whether the data support a particular hypothesis.",
+"l": "H"
+},
+{
+"t": "Independent variable",
+"d": "The variable used to explain changes in the dependent variable, which is often denoted as . Multiple regression models have two or more independent variables, and these are often denoted by , .",
+"l": "I"
+},
+{
+"t": "Indicator variable",
+"d": "A variable that takes the value 1 when a condition is true and 0 otherwise. Also called a dummy variable.",
+"l": "I"
+},
+{
+"t": "Indifference curve",
+"d": "A line of all combinations of goods, outcomes, or portfolios that provide an investor with the same level of utility or satisfaction.",
+"l": "I"
+},
+{
+"t": "Industry risks",
+"d": "Risks that are specific to a particular sector or industry within the broader economy. Also called sector risks.",
+"l": "I"
+},
+{
+"t": "Inflation risk",
+"d": "The risk that expected inflation deviates from actual inflation and will lead to a loss of purchasing power.",
+"l": "I"
+},
+{
+"t": "Input layer",
+"d": "The initial layer in a neural network that receives raw data, with each neuron representing a feature or variable.",
+"l": "I"
+},
+{
+"t": "Intercept",
+"d": "The expected value of the dependent variable when all independent variables are zero; it is where the regression line crosses the y-axis.",
+"l": "I"
+},
+{
+"t": "Interest rate risk",
+"d": "The uncertainty of returns due to interest rate fluctuations.",
+"l": "I"
+},
+{
+"t": "Interquartile range (IQR)",
+"d": "The difference between the 75th and 25th percentiles; represents the range within which the central 50% of the data falls.",
+"l": "I"
+},
+{
+"t": "Issuer risk",
+"d": "Risk that encompasses a firm’s business and financial risks.",
+"l": "I"
+},
+{
+"t": "Joint distributions",
+"d": "The simultaneous distribution of two random variables.",
+"l": "J"
+},
+{
+"t": "Judgmental sampling",
+"d": "A sampling method that selects elements based on expertise.",
+"l": "J"
+},
+{
+"t": "Kurtosis",
+"d": "Quantifies the shape of a distribution’s tails in relation to its peak.",
+"l": "K"
+},
+{
+"t": "Large language models (LLMs)",
+"d": "Advanced AI models capable of processing and generating text based on context from vast datasets.",
+"l": "L"
+},
+{
+"t": "Law of large numbers",
+"d": "The convergence of the empirical mean to the unconditional mean under certain conditions over a large number of random trials.",
+"l": "L"
+},
+{
+"t": "Least squares criterion",
+"d": "The objective of ordinary least squares regression wherein we seek to minimize the sum of the squared residuals between observed values and values predicted by the regression model or the error terms.",
+"l": "L"
+},
+{
+"t": "Leptokurtic distribution",
+"d": "A distribution that has heavier tails than a normal distribution, indicating a higher likelihood of extreme values. Also called long-tailed or fat-tailed distribution.",
+"l": "L"
+},
+{
+"t": "Levels of significance",
+"d": "Reflects the evidence required for rejecting the null hypothesis and depends on the nature of the hypotheses and the severity of potential errors.",
+"l": "L"
+},
+{
+"t": "Leverage",
+"d": "The use of debt in addition to an investor’s own capital.",
+"l": "L"
+},
+{
+"t": "Lexical analysis",
+"d": "The examination of word frequency and pattern recognition based on keywords and phrases within a document.",
+"l": "L"
+},
+{
+"t": "Linear regression",
+"d": "A method used to model the relationship between one dependent and one or more independent variables by fitting a linear equation to the data.",
+"l": "L"
+},
+{
+"t": "Lin-log model",
+"d": "A model where the dependent variable is linear, but the independent variable is logarithmic.",
+"l": "L"
+},
+{
+"t": "Logistic distribution",
+"d": "A continuous probability distribution characterized by a symmetric, S-shaped CDF, used in logistic regression and neural networks, defined by its location and scale parameters.",
+"l": "L"
+},
+{
+"t": "Log-lin model",
+"d": "A model where the dependent variable is logarithmic, but the independent variable is linear.",
+"l": "L"
+},
+{
+"t": "Log-log model",
+"d": "A model where both the dependent and independent variables are logarithmic.",
+"l": "L"
+},
+{
+"t": "Log-normal distribution",
+"d": "This type of distribution occurs when the logarithm of the variable is normally distributed. Accordingly, the variable is positively skewed and can take only positive values. A popular distribution for asset prices.",
+"l": "L"
+},
+{
+"t": "Long-only portfolio",
+"d": "A portfolio that holds only purchased assets, expecting their value to increase.",
+"l": "L"
+},
+{
+"t": "Long–short strategy",
+"d": "An investment strategy that buys assets expected to rise and sells those expected to fall.",
+"l": "L"
+},
+{
+"t": "Loss gradients",
+"d": "The rates of change of a model’s loss function in relation to its parameters; they indicate how adjustments to these parameters influence the error.",
+"l": "L"
+},
+{
+"t": "Machine learning (ML)",
+"d": "Techniques designed to enable computers to learn from data and make predictions.",
+"l": "M"
+},
+{
+"t": "Macro risks",
+"d": "Broad, economy-wide risks that influence the performance of investments. Also called systematic risk.",
+"l": "M"
+},
+{
+"t": "Margin of error",
+"d": "The range within which the true population parameter is expected to fall, with a certain level of confidence, representing the amount of random sampling error. It reflects the confidence interval.",
+"l": "M"
+},
+{
+"t": "Marginal density",
+"d": "The probability distribution of a single variable within a multivariate distribution that isolates the single variable’s distribution from other variables in the joint distribution.",
+"l": "M"
+},
+{
+"t": "Market capitalization",
+"d": "The product of the total number of outstanding securities of a company and its current market price per share.",
+"l": "M"
+},
+{
+"t": "Market-capitalization weighting",
+"d": "Weighs each constituent security in an index based on the aggregate market capitalization of the constituent securities in the index.",
+"l": "M"
+},
+{
+"t": "Market float",
+"d": "The proportion of the constituent security that is available to the investing public.",
+"l": "M"
+},
+{
+"t": "Market risk",
+"d": "Risk that represents the possibility that market forces will affect the returns of financial assets, instruments, and indicators in an unexpected manner.",
+"l": "M"
+},
+{
+"t": "Market risk premium",
+"d": "The extra return expected from holding a risky market portfolio over a risk-free asset.",
+"l": "M"
+},
+{
+"t": "Markowitz efficient frontier",
+"d": "A representation of optimal portfolios that offer the highest return for each risk level or minimize risk for a given return. Also known as efficient frontier.",
+"l": "M"
+},
+{
+"t": "Matrix",
+"d": "A rectangular array of numbers arranged in rows and columns.",
+"l": "M"
+},
+{
+"t": "Mean",
+"d": "Quantifies the central tendency and is the sum of all values in a dataset divided by the number of values. Also called average.",
+"l": "M"
+},
+{
+"t": "Mean absolute deviation",
+"d": "Quantifies variability and is the average of the absolute differences between each value in a set of values and the mean of all the values.",
+"l": "M"
+},
+{
+"t": "Mean square error (MSE)",
+"d": "The sum of squares error divided by the degrees of freedom.",
+"l": "M"
+},
+{
+"t": "Mean square regression (MSR)",
+"d": "The sum of squares regression divided by the number of independent variables.",
+"l": "M"
+},
+{
+"t": "Mean–variance utility",
+"d": "A utility function that represents an investor’s preferences using only two factors: the expected return (mean) and the risk (variance) of an investment portfolio.",
+"l": "M"
+},
+{
+"t": "Measure of central tendency",
+"d": "A single value that quantifies a set of data by identifying the central position within that set of data, typically the mean and sometimes the median or mode.",
+"l": "M"
+},
+{
+"t": "Median",
+"d": "The middle value of a dataset when it is ordered from least to greatest.",
+"l": "M"
+},
+{
+"t": "Median absolute deviation",
+"d": "Quantifies variability and is the median of the absolute differences between each value in a set of values and the median of all the values.",
+"l": "M"
+},
+{
+"t": "Mesokurtic distribution",
+"d": "A distribution with a kurtosis similar to that of a normal distribution, with a moderate level of peak and tail thickness.",
+"l": "M"
+},
+{
+"t": "Micro risks",
+"d": "Factors specific to the issuer that determine investment returns based on the firm’s underlying economic characteristics, such as earning power, market position, financial strength captured by its sales and sales growth, operating margins, and return on assets and equity. Also called unsystematic risks.",
+"l": "M"
+},
+{
+"t": "Minimum-variance frontier",
+"d": "The set of portfolios with the lowest possible risk for a given expected return.",
+"l": "M"
+},
+{
+"t": "Minimum-variance portfolio",
+"d": "The portfolio with the lowest possible variance among all feasible portfolios.",
+"l": "M"
+},
+{
+"t": "Minimum-variance unbiased estimator (MVUE)",
+"d": "An estimator that is both unbiased and efficient, meaning it has the smallest possible standard deviation among all unbiased estimators.",
+"l": "M"
+},
+{
+"t": "Modal interval",
+"d": "The range with the highest frequency in a grouped frequency distribution.",
+"l": "M"
+},
+{
+"t": "Mode",
+"d": "The most frequently occurring value or values in a dataset.",
+"l": "M"
+},
+{
+"t": "Moments of a statistical distribution",
+"d": "A set of values that provide important information about the shape and characteristics of a distribution, including its central location, dispersion, skewness (third moment), and kurtosis (fourth moment).",
+"l": "M"
+},
+{
+"t": "Money-weighted rate of return",
+"d": "A measure of return that takes into account the size and the timing of the cash flows and is equivalent to the IRR. Also known as dollar-weighted rate of return.",
+"l": "M"
+},
+{
+"t": "Monte Carlo simulation",
+"d": "A computational method that uses repeated random sampling to estimate the behavior and outcomes of a complex system or process. Often, a random number is drawn from a uniform distribution which is then transformed to a draw from another distribution.",
+"l": "M"
+},
+{
+"t": "Mortgage",
+"d": "A loan secured by real estate property that is typically repaid over time with a series of regular payments.",
+"l": "M"
+},
+{
+"t": "Mortgage-backed securities",
+"d": "Financial instruments backed by mortgage loan pools, with payments from mortgage interest and principal.",
+"l": "M"
+},
+{
+"t": "Multiple linear regression",
+"d": "A statistical method that models the relationship between a dependent variable and two or more independent variables by fitting a linear equation to the observed data.",
+"l": "M"
+},
+{
+"t": "Mutual fund theorem",
+"d": "The theory that the market portfolio is mean–variance efficient and has the highest Sharpe Ratio among all portfolios. This result has significant implications for investment management.",
+"l": "M"
+},
+{
+"t": "Natural language processing (NLP)",
+"d": "A field focused on developing computer programs to analyze and interpret human language.",
+"l": "N"
+},
+{
+"t": "Net return",
+"d": "The return to the investor after deducting the investment manager’s management expenses, custodial fees, taxes, or any other costs related directly to the management and administration of an investment.",
+"l": "N"
+},
+{
+"t": "Neural networks",
+"d": "Computational models inspired by biological neural systems, consisting of interconnected nodes (neurons) that process data through layers.",
+"l": "N"
+},
+{
+"t": "No-arbitrage principle",
+"d": "Securities with identical risk and return profiles cannot be priced differently without providing an opportunity for risk-free profit.",
+"l": "N"
+},
+{
+"t": "Noisy data",
+"d": "Data containing random errors, irrelevant information, or inconsistencies that can obscure underlying patterns.",
+"l": "N"
+},
+{
+"t": "Non-parametric tests",
+"d": "Statistical tests that do not assume any statistical distribution for the data and that are often appropriate for categorical data or small sample sizes.",
+"l": "N"
+},
+{
+"t": "Non-probability sampling",
+"d": "A sampling method that relies on such factors as judgment or convenience, risking non- representative samples.",
+"l": "N"
+},
+{
+"t": "Non-stationary",
+"d": "Used to describe time-varying and unstable statistical properties.",
+"l": "N"
+},
+{
+"t": "Non-systematic risk",
+"d": "(also called unsystematic or idiosyncratic risk) The portion of total risk that is unique to a specific company, industry, or asset and can be reduced or eliminated through diversification.",
+"l": "N"
+},
+{
+"t": "Normal distribution",
+"d": "A continuous probability distribution characterized by a symmetrical, bell-shaped curve and defined completely by its mean and standard deviation. It is a cornerstone of statistical analysis. The “bell” shape means that observations near the mean are more likely than those away from it. Also known as Gaussian distribution.",
+"l": "N"
+},
+{
+"t": "Null hypothesis",
+"d": "A statement about a population parameter assumed to be true, or equal to a parameter, unless refuted by sample evidence.",
+"l": "N"
+},
+{
+"t": "One-factor risk model",
+"d": "A model that explains the expected return of an asset based on its systematic risk, measured by its beta relative to the market, such as the CAPM.",
+"l": "O"
+},
+{
+"t": "One-year forward rate",
+"d": "The interest rate agreed on today for a loan that will start in one year and mature in two years.",
+"l": "O"
+},
+{
+"t": "Opportunity cost",
+"d": "The value that investors forego by choosing a particular course of action, such as foregoing or delaying consumption.",
+"l": "O"
+},
+{
+"t": "Optimal portfolio",
+"d": "A portfolio that offers the highest expected return for a given level of risk.",
+"l": "O"
+},
+{
+"t": "Optimal risky portfolio",
+"d": "Often called tangency portfolio. A non-risk-free portfolio that maximizes the risk–return trade-off, providing the highest possible return per unit of risk.",
+"l": "O"
+},
+{
+"t": "Option premium",
+"d": "The price the investor pays for buying an option.",
+"l": "O"
+},
+{
+"t": "Ordinary least squares (OLS) regression",
+"d": "A method of estimating linear relationships between variables by finding variables that minimize the sum of squares error (SSE).",
+"l": "O"
+},
+{
+"t": "Outlier",
+"d": "An observation in a dataset that lies an abnormal distance from other values in a random sample from a population and can significantly affect the mean and standard deviation of the data.",
+"l": "O"
+},
+{
+"t": "Output layer",
+"d": "The final layer in a neural network that provides the model’s prediction or output.",
+"l": "O"
+},
+{
+"t": "Overfitting",
+"d": "Defect of a model learning training data too precisely, including noise, resulting in poor performance for new, unseen data.",
+"l": "O"
+},
+{
+"t": "Panel data",
+"d": "This type of data includes multiple observations of the same entities over time, combining both cross-sectional and time-series dimensions.",
+"l": "P"
+},
+{
+"t": "Parametric tests",
+"d": "Statistical tests that assume the data follow a certain distribution, typically a normal distribution or its derived variants, and meet assumptions about randomness, sample size, and variance.",
+"l": "P"
+},
+{
+"t": "Path-dependent option",
+"d": "An option whose value depends on the price path of the underlying asset.",
+"l": "P"
+},
+{
+"t": "Percentile",
+"d": "A quantile division wherein the interval size is 1% of the data observations.",
+"l": "P"
+},
+{
+"t": "Periodic rebalancing",
+"d": "Adjusts the weightings of the securities within the index to align with the original target.",
+"l": "P"
+},
+{
+"t": "Perpetual bonds",
+"d": "Bonds with no stated maturity date that are not redeemable.",
+"l": "P"
+},
+{
+"t": "Perpetuity",
+"d": "A perpetual annuity, or a set of never-ending level sequential cash flows, with the first cash flow occurring one period from now.",
+"l": "P"
+},
+{
+"t": "p-hacking",
+"d": "The manipulation of data analysis until statistically significant results are achieved.",
+"l": "P"
+},
+{
+"t": "Platykurtic distribution",
+"d": "A distribution with thinner tails compared to a normal distribution, suggesting a lower likelihood of extreme values. Also called thin-tailed distribution or short-tailed distribution.",
+"l": "P"
+},
+{
+"t": "Poisson distribution",
+"d": "Distribution that models the number of events occurring within a fixed interval of time or space where said events happen independently at a known constant rate, , per unit of time.",
+"l": "P"
+},
+{
+"t": "Portfolio drift",
+"d": "A movement of the allocation in a portfolio away from pre-defined objectives due to performance differentials in the underlying assets and/or actions taken by the portfolio managers.",
+"l": "P"
+},
+{
+"t": "Power of the test",
+"d": "The probability of correctly rejecting a false null hypothesis, which is the complement of the probability of a Type II error.",
+"l": "P"
+},
+{
+"t": "Premium",
+"d": "In the case of bonds, “premium” refers to the amount by which a bond is priced above its face (par) value. In the case of an option, it is the amount paid for the option contract.",
+"l": "P"
+},
+{
+"t": "Price return index",
+"d": "An index that only measures the percentage change in price, the capital appreciation return. Also known as price index.",
+"l": "P"
+},
+{
+"t": "Price-to-earnings ratio (P/E)",
+"d": "The ratio of share price to earnings per share.",
+"l": "P"
+},
+{
+"t": "Price-weighted index",
+"d": "Weighs each constituent security in an index based on the aggregate sum of the price of the constituent securities in the index.",
+"l": "P"
+},
+{
+"t": "Probability density function (PDF)",
+"d": "Describes the likelihood of a continuous random variable lying in a small range around a specific value.",
+"l": "P"
+},
+{
+"t": "Probability mass function (PMF)",
+"d": "Function that assigns probabilities for a discrete random variable to be equal to some particular value.",
+"l": "P"
+},
+{
+"t": "Probability sampling",
+"d": "A sampling method that ensures every member of the population has an equal chance of selection, leading to a representative sample.",
+"l": "P"
+},
+{
+"t": "Probability tree",
+"d": "A probabilistic analysis of possible future states across distinct paths, each representing a specific outcome with an assigned probability. Also known as decision tree.",
+"l": "P"
+},
+{
+"t": "Proxy",
+"d": "A substitute instrument used for analysis in place of another with insufficient historical data.",
+"l": "P"
+},
+{
+"t": "Pulling",
+"d": "Random variable generation, or the process of drawing a random number from a probability distribution.",
+"l": "P"
+},
+{
+"t": "p-value",
+"d": "The probability of observing results as extreme as observed in the sample, assuming the null hypothesis is true.",
+"l": "P"
+},
+{
+"t": "Qualitative data",
+"d": "Non-numerical information, such as market sentiment, management quality, environmental considerations, and geopolitical influences.",
+"l": "Q"
+},
+{
+"t": "Quantile",
+"d": "Division of observations into intervals of equal size or with an equal amount of data.",
+"l": "Q"
+},
+{
+"t": "Quantitative data",
+"d": "Numerical information, including prices, returns, interest and currency exchange rates, accounting figures, and economic indicators.",
+"l": "Q"
+},
+{
+"t": "Quartile",
+"d": "A quantile division wherein the interval size is 25% of the data observations.",
+"l": "Q"
+},
+{
+"t": "Quintile",
+"d": "A quantile division wherein the interval size is 20% of the data observations.",
+"l": "Q"
+},
+{
+"t": "Random variable",
+"d": "A variable that with values that are, at least in part, randomly determined.",
+"l": "R"
+},
+{
+"t": "Range",
+"d": "The difference between the highest and lowest values in a dataset; a simple measure of dispersion.",
+"l": "R"
+},
+{
+"t": "Realized returns",
+"d": "Returns from buying or selling an investment or receiving capital distribution income from the investment.",
+"l": "R"
+},
+{
+"t": "Real option",
+"d": "The flexibility in making investment decisions that represents the right but not the obligation to undertake certain business initiatives, such as deferring, abandoning, expanding, or contracting a project.",
+"l": "R"
+},
+{
+"t": "Real returns",
+"d": "Inflation-adjusted returns.",
+"l": "R"
+},
+{
+"t": "Real risk-free rate",
+"d": "Inflation-adjusted return obtained by investing in a risk-free government debt.",
+"l": "R"
+},
+{
+"t": "Reconstitution",
+"d": "Updating the index’s composition by adding or removing securities to ensure it accurately reflects the intended target market or sector.",
+"l": "R"
+},
+{
+"t": "Regression coefficients",
+"d": "The estimated parameters in a regression model that quantify the relationship between an independent variable and the dependent variable, indicating how much the dependent variable changes as the independent variable changes.",
+"l": "R"
+},
+{
+"t": "Reinforcement learning",
+"d": "Machine learning approach where algorithms learn through trial and error and by receiving rewards or penalties to optimize decision making.",
+"l": "R"
+},
+{
+"t": "Relative dispersion",
+"d": "Quantifies the spread or variability of a set of data relative to a benchmark or mean, often used to compare the variability between different datasets.",
+"l": "R"
+},
+{
+"t": "Relative risk aversion",
+"d": "A measure of how risk aversion changes as an investor’s wealth changes.",
+"l": "R"
+},
+{
+"t": "Replicating portfolio",
+"d": "A portfolio with the same value and payoff characteristics as the option being valued.",
+"l": "R"
+},
+{
+"t": "Required rate of return",
+"d": "The minimum rate of return an investor must earn to accept the investment.",
+"l": "R"
+},
+{
+"t": "Resampling",
+"d": "A technique of repeatedly sampling data to make inferences about population parameters.",
+"l": "R"
+},
+{
+"t": "Resampling with replacement",
+"d": "A method where sampled data points are returned to the pool for possible re-selection.",
+"l": "R"
+},
+{
+"t": "Residual",
+"d": "In the sample regression model, the difference between the observed value of the dependent variable and the fitted value from the regression equation for the observation.",
+"l": "R"
+},
+{
+"t": "Return-constrained optimization",
+"d": "A method that determines the lowest possible risk available at the specified return level, identifying asset combinations that lie on the efficient frontier. Optimizing for the lowest portfolio risk, , for a desired level of return.",
+"l": "R"
+},
+{
+"t": "Risk",
+"d": "The uncertainty regarding the actual or realized return on an investment.",
+"l": "R"
+},
+{
+"t": "Risk-adjusted return optimization",
+"d": "An approach that identifies asset combinations that create portfolios with the highest risk-adjusted returns on the efficient frontier. Optimizing to maximize the Sharpe ratio, , where represents the risk-free rate.",
+"l": "R"
+},
+{
+"t": "Risk-averse investors",
+"d": "Investors who prefer less variable or guaranteed outcomes over gambles with higher expected value.",
+"l": "R"
+},
+{
+"t": "Risk-constrained optimization",
+"d": "An approach that identifies asset combinations that create portfolios on the efficient frontier, delivering the highest possible returns at a specified risk level. Optimizing for the highest expected return, , for a given level of risk.",
+"l": "R"
+},
+{
+"t": "Risk-free rate",
+"d": "The return on an investment without any default or reinvestment risk; typically represented as the return on short-term government bonds.",
+"l": "R"
+},
+{
+"t": "Risk-neutral investors",
+"d": "Investors who are indifferent between gambles and guaranteed outcomes that have the same expected value.",
+"l": "R"
+},
+{
+"t": "Risk preference",
+"d": "A description of investors’ attitudes toward risk and how much uncertainty they will accept for potential gains.",
+"l": "R"
+},
+{
+"t": "Risk premium",
+"d": "The additional returns expected for bearing extra risks that vary according to the financial asset type, investment time horizon, and other specific risk factors.",
+"l": "R"
+},
+{
+"t": "Risk–return trade-off",
+"d": "The principle that higher potential returns on an investment are generally associated with higher levels of risk.",
+"l": "R"
+},
+{
+"t": "Risk-seeking investors",
+"d": "Investors who prefer gambles with uncertain outcomes over guaranteed ones with the same expected value.",
+"l": "R"
+},
+{
+"t": "Risk tolerance",
+"d": "The amount of risk an investor is willing to accept to meet their goals.",
+"l": "R"
+},
+{
+"t": "Risky portfolio",
+"d": "A collection of assets that has, in aggregation, an uncertain return.",
+"l": "R"
+},
+{
+"t": "Robust",
+"d": "In the context of statistics, robust means that the results are reliable even given the existence or introduction of outliers to the dataset.",
+"l": "R"
+},
+{
+"t": "Robust estimator",
+"d": "An estimator that is not unduly affected by outliers or deviations from assumptions, such as the median.",
+"l": "R"
+},
+{
+"t": "Root of time law",
+"d": "The standard deviation of a distribution scales with the square root of time.",
+"l": "R"
+},
+{
+"t": "Sampling distribution of a statistic",
+"d": "The distribution of all possible values that the test statistic under the null hypothesis can assume when computed from samples of the same size randomly drawn from the same population.",
+"l": "S"
+},
+{
+"t": "Sampling error",
+"d": "The difference between the observed value of a statistic and the true population parameter it estimates due to using subsets of the population.",
+"l": "S"
+},
+{
+"t": "Sector risks",
+"d": "Risks that are specific to a particular sector or industry within the broader economy. Also called industry risks.",
+"l": "S"
+},
+{
+"t": "Security market index",
+"d": "A portfolio of marketable securities representing a given security market, market segment, or asset class.",
+"l": "S"
+},
+{
+"t": "Security market line (SML)",
+"d": "A linear relationship, derived from the capital asset pricing model (CAPM), that shows an asset’s expected return as a function of its systematic (market) risk, measured by beta.",
+"l": "S"
+},
+{
+"t": "Self-supervised learning",
+"d": "A learning approach where models ingest large and diverse datasets without explicit labels to capture a broad understanding.",
+"l": "S"
+},
+{
+"t": "Semi-structured data",
+"d": "Data that combine elements of both structured and unstructured formats.",
+"l": "S"
+},
+{
+"t": "Semi-variance",
+"d": "Quantifies the variability of values that are below the mean of a dataset and can be a measure of the downside return and risk of an investment.",
+"l": "S"
+},
+{
+"t": "Sharpe ratio",
+"d": "A measure of the risk-adjusted return of an investment by comparing its excess return (over a risk- free rate) to its standard deviation, capturing how much return is earned per unit of risk.",
+"l": "S"
+},
+{
+"t": "Short selling",
+"d": "The practice of profiting from the decline of a security’s price, typically by borrowing shares to sell and later repurchasing them at a lower price.",
+"l": "S"
+},
+{
+"t": "Simple linear regression",
+"d": "A statistical method that models the linear relationship between a dependent variable and a single independent variable by fitting a straight line to the data.",
+"l": "S"
+},
+{
+"t": "Simple random sampling",
+"d": "A sampling method that surveys a representative sample to compute the sample mean.",
+"l": "S"
+},
+{
+"t": "Simulation",
+"d": "A method to predict theoretical outcomes for a system or calculation.",
+"l": "S"
+},
+{
+"t": "Skewness",
+"d": "Quantifies the asymmetry of the probability distribution of a real-valued random variable, where positive skewness indicates a distribution with an asymmetric tail extending toward more positive values or the right tail.",
+"l": "S"
+},
+{
+"t": "Slope coefficient",
+"d": "The change in the dependent variable associated with a one-unit change in the independent variable.",
+"l": "S"
+},
+{
+"t": "Spearman rank correlation coefficient",
+"d": "A nonparametric measure of the strength and direction of a monotonic relationship between two ranked variables.",
+"l": "S"
+},
+{
+"t": "Spread",
+"d": "The difference between any two rates.",
+"l": "S"
+},
+{
+"t": "Spurious correlation",
+"d": "A correlation between two variables that appears to be causally related but is actually due to either coincidence or the presence of a third, unseen factor.",
+"l": "S"
+},
+{
+"t": "Standard deviation",
+"d": "The square root of the variance, this statistic measures the amount of variability or dispersion in a set of data.",
+"l": "S"
+},
+{
+"t": "Standard error of the estimate",
+"d": "(SEE or ). Also known as the standard error of the regression or root mean square error; it measures the standard deviation of the residuals.",
+"l": "S"
+},
+{
+"t": "Standard error of the mean",
+"d": "The standard deviation of the sampling distribution of the sample mean.",
+"l": "S"
+},
+{
+"t": "Standard normal distribution",
+"d": "A special case of the normal distribution with and .",
+"l": "S"
+},
+{
+"t": "Stationary",
+"d": "Used to describe statistical properties that remain consistent over time, making statistical methods more applicable and interpretations more accurate.",
+"l": "S"
+},
+{
+"t": "Statistical inference",
+"d": "The process of inferring properties of an underlying probability distribution.",
+"l": "S"
+},
+{
+"t": "Stochastic variable",
+"d": "The expression typically used in finance for a random variable.",
+"l": "S"
+},
+{
+"t": "Stratified random sampling",
+"d": "A sampling method that divides the population into subpopulations (strata) based on various representative filtering criteria.",
+"l": "S"
+},
+{
+"t": "Structured data",
+"d": "Data organized in tables, commonly stored in databases, where each field represents the same type of information.",
+"l": "S"
+},
+{
+"t": "Style drift",
+"d": "A movement of the allocation in a portfolio away from the initially implemented or pre-defined investment style or strategy.",
+"l": "S"
+},
+{
+"t": "Sum of squares error (SSE)",
+"d": "Also known as the sum of the squared residuals. The total of the squared differences between observed and predicted values, representing unexplained variation.",
+"l": "S"
+},
+{
+"t": "Sum of squares regression (SSR)",
+"d": "The total variation explained by the model, calculated as the squared differences between predicted values and the mean of the dependent variable.",
+"l": "S"
+},
+{
+"t": "Sum of squares total (SST)",
+"d": "The total variation in the dependent variable about its mean.",
+"l": "S"
+},
+{
+"t": "Sum of the squared residuals",
+"d": "The total of the squared differences between observed and predicted values, representing unexplained variation. Also known as the sum of squares error (SSE).",
+"l": "S"
+},
+{
+"t": "Supervised learning",
+"d": "Machine learning in which algorithms learn to model relationships based on labeled training data.",
+"l": "S"
+},
+{
+"t": "Systematic risk",
+"d": "Broad, economy-wide risk that influences the performance of investments. This unavoidable, inherent market risk that affects all equity securities is also called macro risk.",
+"l": "S"
+},
+{
+"t": "Tangency portfolio",
+"d": "A non-risk-free portfolio that maximizes the risk–return trade-off, providing the highest possible return per unit of risk. Also called optimal risky portfolio.",
+"l": "T"
+},
+{
+"t": "Target semi-deviation",
+"d": "Quantifies the dispersion in a dataset by focusing on the deviations of the data points below a specified target or threshold value.",
+"l": "T"
+},
+{
+"t": "Terminal value",
+"d": "The expected value of a share at the end of the investment horizon—in effect, the expected selling price.",
+"l": "T"
+},
+{
+"t": "Test dataset",
+"d": "A subset of the data that evaluates how well the model predicts on unseen data.",
+"l": "T"
+},
+{
+"t": "Test statistic",
+"d": "A value calculated based on a sample that, when used in conjunction with a decision rule, forms the basis for deciding whether to reject the null hypothesis.",
+"l": "T"
+},
+{
+"t": "Text analytics",
+"d": "The use of computer programs to analyze and derive meaning from large, unstructured text or voice-based datasets.",
+"l": "T"
+},
+{
+"t": "Thin-tailed distribution",
+"d": "A distribution with thinner tails compared to a normal distribution, suggesting a lower likelihood of extreme values. Also called platykurtic distribution or short-tailed distribution.",
+"l": "T"
+},
+{
+"t": "Time-series data",
+"d": "This type of data includes observations over time for the same entity, such as one company or country, over several years.",
+"l": "T"
+},
+{
+"t": "Time value of money",
+"d": "The tradeoff between cash flows received today versus those received on a future date, allowing the comparison of the current or present value of one or more cash flows to those received at different times in the future.",
+"l": "T"
+},
+{
+"t": "Time-weighted rate of return",
+"d": "The compound rate of growth of an investment over a given time period, geometrically linking the returns of subperiods determined by each cash flow event.",
+"l": "T"
+},
+{
+"t": "Total probability rule for expected value",
+"d": "The expected values of different possible outcomes of a random variable, weighted by the likelihood of each outcome.",
+"l": "T"
+},
+{
+"t": "Total return",
+"d": "The sum of capital appreciation return and capital distribution return.",
+"l": "T"
+},
+{
+"t": "Training dataset",
+"d": "A dataset that allows an algorithm to identify relationships between inputs and outputs based on historical patterns.",
+"l": "T"
+},
+{
+"t": "Transformers",
+"d": "Neural network architectures designed to handle long-range dependencies in text, capturing context and meaning effectively.",
+"l": "T"
+},
+{
+"t": "Trimmed mean",
+"d": "Quantifies the estimate of central tendency by reducing the influence of outliers.",
+"l": "T"
+},
+{
+"t": "Type I error",
+"d": "A false positive result that leads to a rejects rejection of a true null hypothesis.",
+"l": "T"
+},
+{
+"t": "Type II error",
+"d": "A false negative result that fails to reject a false null hypothesis.",
+"l": "T"
+},
+{
+"t": "Unbiased estimate",
+"d": "A statistical estimate whose expected value is equal to the value of the population parameter it aims to estimate, ensuring no systematic error in its calculation.",
+"l": "U"
+},
+{
+"t": "Unbiased estimator",
+"d": "An estimator whose expected value is equal to the parameter it estimates.",
+"l": "U"
+},
+{
+"t": "Unconditional covariance",
+"d": "The direction of the linear relationship between two random variables.",
+"l": "U"
+},
+{
+"t": "Unconditional expectation",
+"d": "The average outcome of a random variable over an infinite number of trials. Also known as unconditional mean or expected value.",
+"l": "U"
+},
+{
+"t": "Unconditional mean",
+"d": "The average outcome of a random variable over an infinite number of trials. Also known as unconditional expectation or expected value.",
+"l": "U"
+},
+{
+"t": "Unconditional standard deviation",
+"d": "The square root of the unconditional variance.",
+"l": "U"
+},
+{
+"t": "Unconditional variance",
+"d": "The expected squared spread of a random variable around its mean.",
+"l": "U"
+},
+{
+"t": "Underfitting",
+"d": "Defect of a model being too simplistic, failing to capture underlying patterns in the data and leading to poor prediction performance.",
+"l": "U"
+},
+{
+"t": "Uniform distribution",
+"d": "Probability distribution where each of the outcomes within a specified range is equally likely. It can be either discrete or continuous.",
+"l": "U"
+},
+{
+"t": "Unrealized returns",
+"d": "Gains or losses if the investment were sold at the current market price that either only exist on paper or the investment hasn’t yet paid out earned capital distributions. Also known as paper gains.",
+"l": "U"
+},
+{
+"t": "Unstructured data",
+"d": "Disparate, unorganized data that cannot be easily represented in tabular form.",
+"l": "U"
+},
+{
+"t": "Unsupervised learning",
+"d": "Machine learning in which algorithms analyze data without labeled outputs to uncover inherent structures and patterns.",
+"l": "U"
+},
+{
+"t": "Unsystematic risks",
+"d": "Factors specific to the issuer that determine investment returns based on the firm’s underlying economic characteristics, such as earning power, market position, financial strength captured by its sales and sales growth, operating margins, and return on assets and equity. Also called micro risks.",
+"l": "U"
+},
+{
+"t": "Utility function",
+"d": "A representation of an investor’s preferences that combines both expected return and risk of a portfolio.",
+"l": "U"
+},
+{
+"t": "Validation dataset",
+"d": "A dataset used to fine-tune model parameters and validate relationships identified during training.",
+"l": "V"
+},
+{
+"t": "Value at risk (VaR)",
+"d": "Quantifies the downside risk and estimates the potential loss with a certain level of confidence for a financial asset, instrument, or portfolio over a specific time period.",
+"l": "V"
+},
+{
+"t": "Variance",
+"d": "σ2, the average of the squared deviations around the population average.",
+"l": "V"
+},
+{
+"t": "Variance–covariance matrix",
+"d": "A rectangular array of numbers or symbols that shows individual asset variances on the diagonal of the matrix and covariances between asset pairs as off-diagonal elements.",
+"l": "V"
+},
+{
+"t": "Variational autoencoders (VAEs)",
+"d": "Neural networks that compress data into a compact form and then attempt to reconstruct them; useful for identifying underlying patterns.",
+"l": "V"
+},
+{
+"t": "Variety",
+"d": "The diversity of data types and formats collected from multiple sources.",
+"l": "V"
+},
+{
+"t": "Varying levels of risk aversion",
+"d": "A non-fixed relationship to risk in which an investor’s risk aversion changes as their wealth changes.",
+"l": "V"
+},
+{
+"t": "Velocity",
+"d": "The speed at which data are generated and communicated, often requiring real-time or nearly real- time processing.",
+"l": "V"
+},
+{
+"t": "Veracity",
+"d": "The credibility and reliability of data sources, crucial for ensuring data quality.",
+"l": "V"
+},
+{
+"t": "Visualization",
+"d": "The formatting, display, and communication of data in an understandable graphical form.",
+"l": "V"
+},
+{
+"t": "Volatility",
+"d": "Quantifies the degree of variation over time, typically measured by the standard deviation.",
+"l": "V"
+},
+{
+"t": "Volatility clustering",
+"d": "A phenomenon where high- or low-volatility periods follow similar periods.",
+"l": "V"
+},
+{
+"t": "Volume",
+"d": "The amount of data included in a dataset.",
+"l": "V"
+},
+{
+"t": "Winsorized mean",
+"d": "Quantifies central tendency by replacing the smallest and largest values in a dataset with the values closest to them, thereby reducing the effect of outliers.",
+"l": "W"
+},
+{
+"t": "Yield-to-maturity (YTM)",
+"d": "The internal rate of return of a bond’s cash flows under constant interest rates where the received intermediate cash payments are reinvested at the same rate as the yield-to-maturity.",
+"l": "Y"
+},
+{
+"t": "Zero-coupon bonds",
+"d": "Bonds that do not pay a coupon but are priced at a discount and pay their full face value at maturity.",
+"l": "Z"
+},
+{
+"t": "Z-score",
+"d": "The number of standard deviations the observation is from the mean in a standard normal distribution. © 2026 CFA Institute",
+"l": "Z"
+}
+]
